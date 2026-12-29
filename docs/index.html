@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>Jo Suhyun Theft Auto</title><meta name="theme-color" content="#101219"><meta name="description" content="신해시장 골목을 걷고 호숫가를 달려 보세요. 배달과 택시 일도 할 수 있는 브라우저용 3D 도시 게임입니다."><link rel="icon" href="./art/jta.svg?v=4144febd4f33">  <script type="module" crossorigin src="./assets/game.js?v=b26724b43453"></script>
+  <link rel="stylesheet" crossorigin href="./assets/game.css?v=b756467615d9">
+</head>
+<body class="intro"><div id="reel" aria-hidden="true">
+ <figure class="s1"><img class="bg" src="./art/b_alley.webp?v=b5db095ce318" alt=""><img class="who" src="./art/c_phone_v2.webp?v=298ac3733bf4" alt=""></figure>
+ <figure class="s2"><img class="bg" src="./art/b_road.webp?v=5f7f8667175e" alt=""><img class="who" src="./art/c_scoot.webp?v=fd09e56c188a" alt=""></figure>
+ <figure class="s3"><img class="bg" src="./art/b_market.webp?v=47d95a8fecf9" alt=""><img class="who" src="./art/c_skewer.webp?v=dec307bd9e42" alt=""></figure>
+ <figure class="s4"><img class="bg" src="./art/b_lake.webp?v=093919ff1266" alt=""><img class="who" src="./art/c_taxi.webp?v=c8a4e4d40367" alt=""></figure>
+ <figure class="s5"><img class="bg" src="./art/b_night.webp?v=042261b834a8" alt=""><img class="who" src="./art/c_run.webp?v=792b2e0a8829" alt=""></figure>
+ <figure class="hero"><img class="bg" src="./art/b_sky.webp?v=7936919646f6" alt=""><img class="who" src="./art/c_hero_v2.webp?v=1809368c7cac" alt=""></figure>
+</div><img id="logo" src="./art/logo.svg?v=14acede5c4f1" alt="Jo Suhyun Theft Auto">
+<canvas id="c"></canvas><div id="pad"></div>
+<div id="hud" hidden>
+ <output id="fpsMeter" hidden aria-live="off"></output>
+ <div id="tr"><div id="stars"></div><b id="money"></b><span id="clock"></span><span id="hpN"></span><i id="arm"></i></div>
+ <div id="job" hidden><b id="jobT"></b><span id="jobS"></span><i><u id="jobB"></u></i></div>
+ <div id="mapw" aria-label="큰 지도 열기" role="button"><canvas id="map"></canvas><i><u id="hp"></u></i></div>
+ <div id="speed" hidden><b id="kmh">0</b><span>km/h</span></div>
+ <div id="place"></div><div id="hint" hidden></div><div id="toast" role="status"></div><div id="saved">저장했습니다.</div>
+ <div id="arrest" hidden><span>경찰에게 잡히고 있습니다.</span><i><u id="arrestB"></u></i></div>
+ <div id="stick" aria-hidden="true"><i id="nub"></i></div>
+ <button id="bMenu" aria-label="메뉴"></button><button id="bJob" aria-label="일" hidden></button><button id="bUse" aria-label="타기"></button><button id="bHit" aria-label="주먹"></button><button id="bJump" aria-label="뛰어오르기"></button><button id="bRun" aria-label="달리기"></button><button id="bHorn" aria-label="경적"></button><button id="bHand" aria-label="주차 브레이크"></button><div id="steer" class="duo"><i role="button" aria-label="좌회전"></i><i role="button" aria-label="우회전"></i></div>
+ <div id="pedal" class="duo"><i role="button" aria-label="제동과 후진"></i><i role="button" aria-label="가속"></i></div>
+</div>
+<div id="menu" hidden><header><div><h1>JTA</h1></div><p><b id="mMoney"></b><span id="mTime"></span></p></header><nav id="mTabs"></nav><main id="mBody"></main><footer><span class="pc"><kbd>Q</kbd><kbd>E</kbd> 메뉴를 넘깁니다.</span><span class="pc"><kbd>Tab</kbd> 게임으로 돌아갑니다.</span><button id="mClose">게임으로 돌아갑니다</button></footer></div>
+<div id="big"></div><div id="fade"></div>
+<div id="load" role="status"><i><u id="bar"></u></i><span id="msg">도시를 불러오고 있습니다.</span></div>
+<div id="title" hidden><nav><button id="cont" hidden><b>이어서 하기</b><span id="contS"></span></button><button id="go"><b>시작하기</b></button><button id="tSet"><b>설정</b></button><button id="tMade"><b>제작 정보</b></button></nav></div>
+<div id="made" role="dialog" aria-modal="true" aria-label="제작 정보" hidden><div><h2>제작 정보</h2><p>지도 © OpenStreetMap 기여자 (ODbL 1.0). 가게 위치와 업종은 소상공인시장진흥공단 상가정보(2026년 9월)를 바탕으로 일부 층과 호실을 보정했습니다. 건물 안의 매장 위치는 실제와 다를 수 있습니다.</p><p>재질과 소품은 Poly Haven(CC0), 간판 글꼴과 그림은 Noto Emoji를 비롯한 SIL OFL 글꼴입니다.</p><p>자동차 모형은 Daniel Zhabotinsky의 Kiri '10, Urban '10, LCT 3000 '07, Compact '07과 denniswoo1993의 SHC MC Free Promotion Car, PolyLabs의 City Bus, 오토바이 모형은 PhotoCanon의 honda-smart-dio-z4-2006-1과 e-restrepo1114의 yamaha yzf-r3 2017을 고쳐 썼습니다(Sketchfab, CC BY 4.0).</p><p>걷고 뛰는 동작은 mocap.cs.cmu.edu의 자료이며 NSF EIA-0196217의 지원으로 만들어졌습니다.</p><p>서 있는 동작은 100STYLE(Ian Mason, Sebastian Starke, Taku Komura, CC BY 4.0)을 고쳐 썼습니다.</p><p>로딩 화면과 첫 화면의 일러스트는 인물 사진과 게임 속 모형, 거리를 참고해 이미지 생성 도구로 만들었습니다. 로고에는 Pricedown Bl을, 메뉴에는 Black Han Sans(SIL OFL)를 사용했습니다.</p><p>실제 장소를 바탕으로 만든 가상의 섬입니다. 상호와 지명은 게임에 맞게 바꿨습니다. 저장 내용은 이 브라우저에만 남습니다.</p><p><a href="./notices.txt" target="_blank" rel="noopener">자료 출처와 이용 조건</a></p><button id="madeX">닫기</button></div></div></body></html>
